@@ -1,0 +1,8 @@
+data/
+SegmentTreeGame.exe
+input_keys.txt
+output.txt
+build/
+.vscode/
+cmake-build-debug/
+cmake-build-release/
